@@ -1,0 +1,13 @@
+# Terraform local files
+terraform/.terraform/
+*.tfstate
+*.tfstate.backup
+*.log
+
+# Node modules (if frontend is Node-based)
+node_modules/
+
+# IDE files (optional)
+.vscode/
+*.idea/
+
